@@ -32,7 +32,7 @@ void BS(int a[],int n,int key){
 int main(){
     int a[]={5,8,12,15,23,34,41};
     int n=7;
-    int key=2;
+    int key=34;
     BS(a,n,key);
 
 }
